@@ -30,3 +30,7 @@ k8s-rbac-who-can get secrets --namespace prod --show-escalation --output json
 ## License
 
 MIT
+
+---
+
+Archived on 2026-11-05. The idea moved to [kubectl-can](https://github.com/moveeeax/kubectl-can/issues/2).
